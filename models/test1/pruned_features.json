@@ -1,0 +1,22 @@
+[
+  "total_pip_count",
+  "number_diversity",
+  "dist_to_opp_1",
+  "board_high_value_nodes_claimed_frac",
+  "Lumber_pips",
+  "dist_to_opp_3",
+  "Ore_pips",
+  "board_high_value_nodes_total",
+  "safe_spots_3_roads_away",
+  "Lumber_node_share_of_remaining",
+  "reachable_spots_3_roads",
+  "safe_spots_2_roads_away",
+  "Ore_node_share_of_remaining",
+  "min_dist_to_center",
+  "resource_diversity",
+  "Wool_pips",
+  "dist_to_opp_2",
+  "Wool_node_share_of_remaining",
+  "board_total_Lumber_pips",
+  "Lumber_opp_claimed_frac"
+]

@@ -1,0 +1,20 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.catan/
+.portfolio-venv/
+
+# Large datasets and trained model binaries
+data_clean/
+dataset/
+*.pkl
+*.joblib
+
+# Local-only directories
+portfolio/
+.claude/
